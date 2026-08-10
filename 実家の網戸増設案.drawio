@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" pages="2">
   <diagram name="ページ-1" id="1JMkYuQ2FW8K7M_dTJCp">
     <mxGraphModel dx="1075" dy="1125" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -57,6 +57,71 @@
         </mxCell>
         <mxCell id="oF8tUOTmZCIneU058B-f-38" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;fontStyle=1" value="底部は重しになるものを取り付け" vertex="1">
           <mxGeometry height="60" width="210" x="194" y="550" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="第二案" id="-NyH--HkXLKOMWYm_0w_">
+    <mxGraphModel dx="798" dy="682" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-0" />
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-1" parent="niAgpDd9DTWMrKx7pfhI-0" />
+        <mxCell id="7d18G_ROcogKsNE2VtSv-0" edge="1" parent="niAgpDd9DTWMrKx7pfhI-1" style="endArrow=none;html=1;rounded=0;strokeWidth=10;strokeColor=#808080;exitX=-0.007;exitY=0.022;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="605" as="sourcePoint" />
+            <mxPoint x="716" y="606" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-2" parent="niAgpDd9DTWMrKx7pfhI-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="480" width="280" x="154" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-3" parent="niAgpDd9DTWMrKx7pfhI-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="460" width="260" x="164" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-4" parent="niAgpDd9DTWMrKx7pfhI-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="260" x="164" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-5" parent="niAgpDd9DTWMrKx7pfhI-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="12" width="15" x="169" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-6" connectable="0" parent="niAgpDd9DTWMrKx7pfhI-1" style="group" value="" vertex="1">
+          <mxGeometry height="485" width="280" x="424" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-7" parent="niAgpDd9DTWMrKx7pfhI-6" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="480" width="280" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-8" parent="niAgpDd9DTWMrKx7pfhI-6" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="460" width="260" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-9" parent="niAgpDd9DTWMrKx7pfhI-6" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="260" x="10" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-10" parent="niAgpDd9DTWMrKx7pfhI-6" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="12" width="15" x="250" y="234" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-13" edge="1" parent="niAgpDd9DTWMrKx7pfhI-6" style="endArrow=none;html=1;rounded=0;strokeWidth=10;strokeColor=#808080;exitX=-0.007;exitY=0.022;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-284.00000000000006" y="-1" as="sourcePoint" />
+            <mxPoint x="292" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-12" parent="niAgpDd9DTWMrKx7pfhI-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCCCCC;strokeWidth=2;fontColor=#333333;strokeColor=#666666;fillStyle=cross-hatch;" value="" vertex="1">
+          <mxGeometry height="480" width="280" x="154" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-15" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;position2=0.53;size=40;position=0.16;fontStyle=1;base=29;" value="金網に網戸用のネットを貼付" vertex="1">
+          <mxGeometry height="70" width="190" x="199" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-17" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;rotation=90;" value="" vertex="1">
+          <mxGeometry height="280" width="20" x="284" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-11" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;" value="" vertex="1">
+          <mxGeometry height="485" width="20" x="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7d18G_ROcogKsNE2VtSv-9" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;rotation=90;" value="" vertex="1">
+          <mxGeometry height="575" width="20" x="418.5" y="-187.5" as="geometry" />
+        </mxCell>
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-14" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;position2=0.19;size=30;position=0.17;fontStyle=1" value="金網転倒防止用の壁(板を縦に配置)" vertex="1">
+          <mxGeometry height="60" width="210" x="450" y="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
