@@ -105,6 +105,9 @@
             <mxPoint x="292" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="7d18G_ROcogKsNE2VtSv-11" parent="niAgpDd9DTWMrKx7pfhI-6" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;position2=0.19;size=30;position=0.17;fontStyle=1" value="金網を底部から支えるレール(溝を設ける)" vertex="1">
+          <mxGeometry height="60" width="244" x="18" y="425" as="geometry" />
+        </mxCell>
         <mxCell id="niAgpDd9DTWMrKx7pfhI-12" parent="niAgpDd9DTWMrKx7pfhI-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCCCCC;strokeWidth=2;fontColor=#333333;strokeColor=#666666;fillStyle=cross-hatch;" value="" vertex="1">
           <mxGeometry height="480" width="280" x="154" y="120" as="geometry" />
         </mxCell>
