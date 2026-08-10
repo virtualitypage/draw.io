@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="2">
-  <diagram name="ページ-1" id="1JMkYuQ2FW8K7M_dTJCp">
-    <mxGraphModel dx="1075" dy="1125" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram name="初期案" id="1JMkYuQ2FW8K7M_dTJCp">
+    <mxGraphModel dx="798" dy="682" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -31,7 +31,7 @@
         <mxCell id="oF8tUOTmZCIneU058B-f-10" parent="oF8tUOTmZCIneU058B-f-11" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
           <mxGeometry height="12" width="15" x="250" y="234" as="geometry" />
         </mxCell>
-        <mxCell id="oF8tUOTmZCIneU058B-f-34" parent="oF8tUOTmZCIneU058B-f-11" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;" value="" vertex="1">
+        <mxCell id="oF8tUOTmZCIneU058B-f-34" parent="oF8tUOTmZCIneU058B-f-11" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF0000;" value="" vertex="1">
           <mxGeometry height="490" width="20" x="20" y="-10" as="geometry" />
         </mxCell>
         <mxCell id="oF8tUOTmZCIneU058B-f-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCCCCC;strokeWidth=2;fontColor=#333333;strokeColor=#666666;fillStyle=cross-hatch;" value="" vertex="1">
@@ -49,10 +49,10 @@
         <mxCell id="oF8tUOTmZCIneU058B-f-31" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;position2=0;size=40;position=0.16;fontStyle=1;base=29;" value="両端はマグネットを貼り付け" vertex="1">
           <mxGeometry height="70" width="190" x="175" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="oF8tUOTmZCIneU058B-f-32" parent="1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;" value="" vertex="1">
+        <mxCell id="oF8tUOTmZCIneU058B-f-32" parent="1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF0000;" value="" vertex="1">
           <mxGeometry height="490" width="20" x="124" y="110" as="geometry" />
         </mxCell>
-        <mxCell id="oF8tUOTmZCIneU058B-f-36" parent="1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;rotation=90;" value="" vertex="1">
+        <mxCell id="oF8tUOTmZCIneU058B-f-36" parent="1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF0000;rotation=90;" value="" vertex="1">
           <mxGeometry height="280" width="20" x="284" y="480" as="geometry" />
         </mxCell>
         <mxCell id="oF8tUOTmZCIneU058B-f-38" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;fontStyle=1" value="底部は重しになるものを取り付け" vertex="1">
@@ -62,7 +62,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="第二案" id="-NyH--HkXLKOMWYm_0w_">
-    <mxGraphModel dx="798" dy="682" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1140" dy="974" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="niAgpDd9DTWMrKx7pfhI-0" />
         <mxCell id="niAgpDd9DTWMrKx7pfhI-1" parent="niAgpDd9DTWMrKx7pfhI-0" />
@@ -114,17 +114,62 @@
         <mxCell id="niAgpDd9DTWMrKx7pfhI-15" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;position2=0.53;size=40;position=0.16;fontStyle=1;base=29;" value="金網に網戸用のネットを貼付" vertex="1">
           <mxGeometry height="70" width="190" x="199" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="niAgpDd9DTWMrKx7pfhI-17" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;rotation=90;" value="" vertex="1">
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-17" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF0000;rotation=90;" value="" vertex="1">
           <mxGeometry height="280" width="20" x="284" y="480" as="geometry" />
         </mxCell>
-        <mxCell id="niAgpDd9DTWMrKx7pfhI-11" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;" value="" vertex="1">
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-11" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF0000;" value="" vertex="1">
           <mxGeometry height="485" width="20" x="120" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="7d18G_ROcogKsNE2VtSv-9" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF3333;rotation=90;" value="" vertex="1">
+        <mxCell id="7d18G_ROcogKsNE2VtSv-9" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;strokeWidth=2;strokeColor=#FF0000;rotation=90;" value="" vertex="1">
           <mxGeometry height="575" width="20" x="418.5" y="-187.5" as="geometry" />
         </mxCell>
-        <mxCell id="niAgpDd9DTWMrKx7pfhI-14" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;position2=0.19;size=30;position=0.17;fontStyle=1" value="金網転倒防止用の壁(板を縦に配置)" vertex="1">
-          <mxGeometry height="60" width="210" x="450" y="60" as="geometry" />
+        <mxCell id="niAgpDd9DTWMrKx7pfhI-14" parent="niAgpDd9DTWMrKx7pfhI-1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;position2=0.19;size=30;position=0.17;fontStyle=1" value="金網転倒防止用の壁(板を&lt;span style=&quot;color: rgb(255, 51, 51);&quot;&gt;縦&lt;/span&gt;に配置)" vertex="1">
+          <mxGeometry height="60" width="210" x="494" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-7" connectable="0" parent="niAgpDd9DTWMrKx7pfhI-1" style="group" value="" vertex="1">
+          <mxGeometry height="50" width="70" x="536" y="632" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-4" parent="uz4imJv7C_SR_fKH_Ufn-7" style="shape=wedgeCallout;whiteSpace=wrap;html=1;rotation=-180;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-2" connectable="0" parent="uz4imJv7C_SR_fKH_Ufn-7" style="group;strokeColor=light-dark(transparent,#FF0000);" value="" vertex="1">
+          <mxGeometry height="15" width="30" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-1" parent="uz4imJv7C_SR_fKH_Ufn-2" style="line;strokeWidth=3;html=1;perimeter=backbonePerimeter;points=[];outlineConnect=0;strokeColor=light-dark(#000000,#FF0000);" value="" vertex="1">
+          <mxGeometry height="10" width="30" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-0" parent="uz4imJv7C_SR_fKH_Ufn-2" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=1;right=1;left=1;top=0;fillColor=none;routingCenterX=-0.5;strokeWidth=3;strokeColor=light-dark(#000000,#FF0000);" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-8" parent="niAgpDd9DTWMrKx7pfhI-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="イメージ図" vertex="1">
+          <mxGeometry height="30" width="84" x="606" y="642" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-10" connectable="0" parent="niAgpDd9DTWMrKx7pfhI-1" style="group" value="" vertex="1">
+          <mxGeometry height="50" width="70" x="410" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-18" connectable="0" parent="uz4imJv7C_SR_fKH_Ufn-10" style="group" value="" vertex="1">
+          <mxGeometry height="50" width="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-21" connectable="0" parent="uz4imJv7C_SR_fKH_Ufn-18" style="group" value="" vertex="1">
+          <mxGeometry height="50" width="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-11" parent="uz4imJv7C_SR_fKH_Ufn-21" style="shape=wedgeCallout;whiteSpace=wrap;html=1;rotation=-180;fillColor=default;tipX=-0.357;tipY=-1.1;" value="" vertex="1">
+          <mxGeometry height="50" width="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-20" connectable="0" parent="uz4imJv7C_SR_fKH_Ufn-21" style="group" value="" vertex="1">
+          <mxGeometry height="25" width="27.5" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-16" parent="uz4imJv7C_SR_fKH_Ufn-20" style="line;strokeWidth=3;html=1;perimeter=backbonePerimeter;points=[];outlineConnect=0;rotation=90;strokeColor=#FF0000;" value="" vertex="1">
+          <mxGeometry height="10" width="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-19" parent="uz4imJv7C_SR_fKH_Ufn-20" style="line;strokeWidth=3;html=1;perimeter=backbonePerimeter;points=[];outlineConnect=0;rotation=80;strokeColor=#999999;" value="" vertex="1">
+          <mxGeometry height="10" width="25" x="2.5" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-13" parent="uz4imJv7C_SR_fKH_Ufn-20" style="line;strokeWidth=3;html=1;perimeter=backbonePerimeter;points=[];outlineConnect=0;" value="" vertex="1">
+          <mxGeometry height="10" width="20" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-22" parent="niAgpDd9DTWMrKx7pfhI-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="イメージ図" vertex="1">
+          <mxGeometry height="30" width="84" x="326" y="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
