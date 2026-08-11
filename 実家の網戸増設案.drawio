@@ -62,7 +62,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="第二案" id="-NyH--HkXLKOMWYm_0w_">
-    <mxGraphModel dx="798" dy="682" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1381" dy="809" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="niAgpDd9DTWMrKx7pfhI-0" />
         <mxCell id="niAgpDd9DTWMrKx7pfhI-1" parent="niAgpDd9DTWMrKx7pfhI-0" />
@@ -176,6 +176,15 @@
         </mxCell>
         <mxCell id="uz4imJv7C_SR_fKH_Ufn-0" parent="uz4imJv7C_SR_fKH_Ufn-26" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=1;right=1;left=1;top=0;fillColor=none;routingCenterX=-0.5;strokeWidth=3;strokeColor=light-dark(#000000,#FF0000);" value="" vertex="1">
           <mxGeometry height="10" width="10" x="10" y="9.001662199012685" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-28" parent="niAgpDd9DTWMrKx7pfhI-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="約180cm" vertex="1">
+          <mxGeometry height="30" width="84" x="50" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-29" parent="niAgpDd9DTWMrKx7pfhI-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="約90cm" vertex="1">
+          <mxGeometry height="30" width="84" x="252" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="uz4imJv7C_SR_fKH_Ufn-30" parent="niAgpDd9DTWMrKx7pfhI-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="約180cm" vertex="1">
+          <mxGeometry height="30" width="84" x="210" y="70" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
